@@ -18,7 +18,7 @@ An interactive dashboard analysing Netflix viewing data by device, genre, plan, 
 - Watch time rose sharply from April to June 2020, which coincides with COVID-19 lockdowns.
 
 ## Dataset
--Practice dataset
+Practice dataset
 
 ## Tools used
 - Power BI Desktop
